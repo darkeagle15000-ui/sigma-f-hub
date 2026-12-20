@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111216">
+  <meta name="description" content="SIGMA COMMUNITY — ruang diskusi, berbagi ide, dan belajar bersama.">
+  <title>SIGMA COMMUNITY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Sigma Community home">
+      <span class="brand-mark">Σ</span>
+      <span><strong>SIGMA</strong><small>COMMUNITY</small></span>
+    </a>
+    <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Cari diskusi atau topik..." aria-label="Cari diskusi"></label>
+    <div class="top-actions"><span class="online-dot"></span><span class="online-label">Community space</span><button class="avatar" id="profileButton" title="Profil demo">S</button></div>
+  </header>
+
+  <div class="layout" id="home">
+    <aside class="sidebar panel">
+      <p class="eyebrow">MENU UTAMA</p>
+      <button class="nav-item active" data-view="home"><span>⌂</span> Beranda</button>
+      <button class="nav-item" data-view="explore"><span>◈</span> Jelajahi</button>
+      <button class="nav-item" data-view="saved"><span>▱</span> Tersimpan</button>
+      <button class="nav-item" data-view="leaderboard"><span>♜</span> Papan Peringkat</button>
+      <div class="side-divider"></div>
+      <p class="eyebrow">RUANG TOPIK</p>
+      <button class="topic-link" data-topic="Umum"><i class="topic-dot red"></i> Umum</button>
+      <button class="topic-link" data-topic="Sains"><i class="topic-dot blue"></i> Sains</button>
+      <button class="topic-link" data-topic="Teknologi"><i class="topic-dot purple"></i> Teknologi</button>
+      <button class="topic-link" data-topic="Gaming"><i class="topic-dot green"></i> Gaming</button>
+      <button class="topic-link" data-topic="Kreativitas"><i class="topic-dot orange"></i> Kreativitas</button>
+      <div class="side-bottom"><div class="mini-logo">Σ</div><p><strong>Built for curious minds.</strong><small>Versi prototipe 0.1</small></p></div>
+    </aside>
+
+    <main class="feed-column">
+      <section class="welcome-card">
+        <div><p class="eyebrow red-text">YOUR IDEAS MATTER</p><h1>Tempat ide bertemu<br><span>komunitas.</span></h1><p class="muted">Bagikan pemikiran, temukan perspektif baru, dan berkembang bersama.</p></div>
+        <div class="orbit-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit-core">Σ</div><b class="orbit-star star-a">✦</b><b class="orbit-star star-b">·</b></div>
+      </section>
+
+      <div class="section-heading"><div><p class="eyebrow">COMMUNITY FEED</p><h2 id="feedTitle">Diskusi terbaru</h2></div><select id="sortSelect" aria-label="Urutkan diskusi"><option value="new">Terbaru</option><option value="popular">Terpopuler</option></select></div>
+
+      <section class="composer panel">
+        <div class="composer-avatar">S</div>
+        <div class="composer-main"><textarea id="postText" rows="2" maxlength="600" placeholder="Apa yang sedang kamu pikirkan? Bagikan ke komunitas..."></textarea><div class="composer-footer"><select id="postTopic" aria-label="Pilih topik"><option>Umum</option><option>Sains</option><option>Teknologi</option><option>Gaming</option><option>Kreativitas</option></select><button class="primary-button" id="publishButton">＋ Buat postingan</button></div></div>
+      </section>
+
+      <div id="feedList" class="feed-list" aria-live="polite"></div>
+      <div id="emptyState" class="empty-state panel" hidden><span>⌕</span><h3>Belum ada diskusi yang cocok</h3><p class="muted">Coba kata kunci atau topik lain.</p></div>
+    </main>
+
+    <aside class="right-column">
+      <section class="panel side-card"><div class="card-heading"><h3>Topik populer</h3><span class="live-tag">LIVE</span></div><div class="trend-item"><span class="trend-icon red-bg">◎</span><div><strong>Teknologi</strong><small>Inovasi dan dunia digital</small></div><b>01</b></div><div class="trend-item"><span class="trend-icon blue-bg">⚛</span><div><strong>Sains</strong><small>Pengetahuan dan penemuan</small></div><b>02</b></div><div class="trend-item"><span class="trend-icon green-bg">▣</span><div><strong>Gaming</strong><small>Game dan pengembangan</small></div><b>03</b></div></section>
+      <section class="panel side-card guidelines"><p class="eyebrow red-text">COMMUNITY NOTES</p><h3>Ruang yang sehat dimulai dari kita.</h3><p class="muted">Hormati pendapat orang lain, diskusikan gagasan dengan sopan, dan jangan bagikan informasi pribadi.</p><a href="#guidelines" id="guidelinesLink">Panduan komunitas ↗</a></section>
+      <section class="panel side-card settings-card"><div class="card-heading"><h3>Tampilan</h3><span>◐</span></div><label for="themeSelect">Tema website</label><select id="themeSelect"><option value="dark">Dark</option><option value="light">Light</option><option value="device">Device Theme</option></select><small class="muted">Device Theme mengikuti pengaturan perangkat.</small></section>
+      <footer class="right-footer">SIGMA COMMUNITY <span>•</span> A community prototype</footer>
+    </aside>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
