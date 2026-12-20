@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">SIGMA Community mark</title>
+  <defs>
+    <linearGradient id="red" x1="18" y1="14" x2="111" y2="115" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF6573"/><stop offset=".48" stop-color="#F33245"/><stop offset="1" stop-color="#B9152C"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="28" y1="22" x2="87" y2="86" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="31" fill="#151820" stroke="#3A2029" stroke-width="2"/>
+  <path d="M27 24H105V43H63L82 63.5 63 85H105V104H27L53 75 40 63.5 53 52 27 24Z" fill="url(#red)" filter="url(#glow)"/>
+  <path d="M27 24H105V43H63L82 63.5 63 85H105" fill="none" stroke="url(#shine)" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M20 113H108" stroke="#F33245" stroke-opacity=".45" stroke-width="2" stroke-linecap="round"/>
+</svg>
